@@ -1,0 +1,42 @@
+# Python cache and artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+.venv_win/
+venv/
+env/
+
+# Node dependencies
+node_modules/
+frontend/node_modules/
+
+# IDE and editor settings
+.vs/
+.vscode/
+.idea/
+
+# Logs and runtime state
+*.log
+*.tmp
+*.pid
+errlogs.json
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Local SDKs and tooling
+google-cloud-sdk/
+
+# Archives and packaged artifacts
+*.zip
+
+# App runtime files
+uvicorn.pid
+
+# Windows installers
+uninstaller.exe

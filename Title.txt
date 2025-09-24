@@ -1,0 +1,53 @@
+Title: 
+Desc: 
+[END]
+
+Title: Generative AI for Youth Mental Wellness
+Desc: Design an AI‑powered, confidential, and empathetic mental wellness solution that supports and guides youth in overcoming stigma and accessing help.
+Challenge
+
+Mental health remains a significant societal taboo in India, creating a formidable barrier for young adults and students seeking support. Amidst intense academic and social pressures, these individuals often lack a confidential, accessible, and non-judgmental outlet to address their mental health concerns. The existing landscape of professional mental healthcare is often out of reach due to high costs, limited availability, and the pervasive social stigma associated with seeking help.
+Objective
+
+Leverage Google Cloud's generative AI to create innovative and impactful solutions that address the mental wellness needs of Indian youth. Participants are encouraged to think beyond traditional approaches and design systems, applications, or platforms that can serve as a supportive resource. Solutions should aim to promote emotional well-being, provide accessible information, and help destigmatize mental health discussions in a culturally sensitive manner.
+[END]
+
+Title: AI-Powered Marketplace Assistant for Local Artisans
+Desc: Create an AI‑driven platform or tool that helps local artisans market their craft, tell their stories, and expand their reach to new digital audiences.
+Challenge
+
+Indian artisans and craftsmen, rich in traditional skills and cultural heritage, often face significant challenges in the modern digital marketplace. A lack of digital marketing skills, limited resources, and the difficulty of bridging traditional craftsmanship with contemporary consumer trends severely restrict their market reach and profitability. This creates a disconnect between valuable, traditional art forms and a wider, digitally-native audience, threatening the sustainability of these crafts.
+Objective
+
+Develop a creative solution leveraging Google Cloud's generative AI to empower local artisans. The solution should aim to enhance their digital presence, improve their marketing and sales strategies, and help them effectively tell the story of their craft. Participants are encouraged to create tools or platforms that harmonize traditional craftsmanship with modern preferences, ultimately expanding market access and securing the future of these unique art forms.
+[END]
+
+Title: Generative AI for Demystifying Legal Documents
+Desc: Develop an AI solution that simplifies complex legal documents into clear, accessible guidance, empowering users to make informed decisions.
+Challenge
+
+Legal documents—such as rental agreements, loan contracts, and terms of service—are often filled with complex, impenetrable jargon that is incomprehensible to the average person. This creates a significant information asymmetry, where individuals may unknowingly agree to unfavorable terms, exposing them to financial and legal risks. There is a pressing need for a tool that can bridge this gap, making essential legal information accessible and understandable to everyone, from everyday citizens to small business owners.
+Objective
+
+Develop a creative and intelligent solution using Google Cloud's generative AI to demystify complex legal documents. The solution should be a reliable first point of contact, offering a private, safe, and supportive environment for users. Participants are encouraged to design platforms, applications, or tools that can provide clear summaries, explain complex clauses, and answer user queries in a simple, practical manner, ultimately empowering individuals to make informed decisions and protect themselves from legal and financial risks.
+[END]
+
+Title: AI-Powered Tool for Combating Misinformation
+Desc: Build an AI‑powered tool that detects potential misinformation and educates users on identifying credible, trustworthy content.
+Challenge
+
+The rapid spread of fake news and misinformation across social media and messaging platforms poses a severe threat in India. This digital contagion can lead to social unrest, public health crises, and widespread financial scams. A major contributing factor is the lack of accessible tools that allow users to quickly verify the information they encounter or to understand the manipulative techniques used to create and spread misleading content.
+Objective
+
+Develop an innovative, Generative AI-powered solution using Google Cloud that empowers users to effectively combat misinformation. The solution should not only help users identify the potential for fake news and scams but also educate them on the underlying reasons a piece of content might be misleading. Participants are encouraged to design tools or applications that go beyond simple fact-checking, fostering a more critical and informed digital citizenry.
+[END]
+
+Title: Personalized Career and Skills Advisor
+Desc: Design a personalized AI career advisor that maps skills, recommends career paths, and prepares students for the evolving job market.
+Challenge
+
+Students in India often face a bewildering array of career choices, compounded by generic guidance that fails to account for their unique interests, aptitudes, and the rapidly evolving job market. The traditional approach to career counseling struggles to keep pace with the emergence of new job roles and the specific skills required to succeed in them. This leaves many students feeling lost and unprepared, creating a critical need for a more dynamic, personalized, and insightful advisory tool.
+Objective
+
+Leverage Google Cloud's generative AI to design an innovative solution that serves as a personalized career and skills advisor for Indian students. The solution should go beyond generic advice, using an individual's unique profile to intelligently recommend suitable career paths and outline the specific, actionable skills required for success in the modern job market. Participants are encouraged to create a platform or tool that adapts to the fast-changing professional landscape, empowering students to make informed decisions about their future.
+[END]

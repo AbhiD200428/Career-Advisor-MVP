@@ -1,0 +1,13 @@
+# Exclude local virtual environments and build artifacts
+.venv/
+.venv_win/
+**/__pycache__/
+**/*.pyc
+.vs/
+.github/
+frontend/node_modules/
+**/node_modules/
+.DS_Store
+.errlogs/
+*.log
+*.tmp

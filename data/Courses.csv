@@ -1,0 +1,37 @@
+course_id,title,provider,url,fee_inr,duration_weeks,is_beginner_friendly
+C001,Introduction to Data Analysis with SQL,SWAYAM,https://swayam.gov.in/,0,6,TRUE
+C002,Google Data Analytics,Google,https://grow.google/intl/en_in/data-analytics-course/,0,26,TRUE
+C003,AI For Everyone,Coursera,https://www.coursera.org/learn/ai-for-everyone,0,4,TRUE
+C004,Machine Learning,Stanford on Coursera,https://www.coursera.org/learn/machine-learning,0,11,FALSE
+C005,AWS Cloud Practitioner Essentials,AWS,https://aws.amazon.com/training/,0,4,TRUE
+C006,DevOps on AWS,AWS,https://aws.amazon.com/training/,0,6,FALSE
+C007,Introduction to Cyber Security,FutureLearn,https://www.futurelearn.com/courses/intro-to-cyber-security,0,8,TRUE
+C008,Google Cybersecurity,Google,https://grow.google/intl/en_in/cybersecurity-course/,0,24,TRUE
+C009,React Basics,Meta on Coursera,https://www.coursera.org/learn/react-basics,0,4,TRUE
+C010,Full Stack Web Development with React,Johns Hopkins on Coursera,https://www.coursera.org/specializations/full-stack-react,0,12,FALSE
+C011,Android Developer Fundamentals,Google,https://developers.google.com/training/android/,0,8,TRUE
+C012,Introduction to Blockchain,Coursera,https://www.coursera.org/learn/blockchain-basics,0,4,TRUE
+C013,Introduction to Robotics,Coursera,https://www.coursera.org/learn/robotics-introduction,0,6,FALSE
+C014,IoT Foundations,edX,https://www.edx.org/learn/iot,0,6,TRUE
+C015,Unity Game Development,Udemy,https://www.udemy.com/topic/unity/,490,10,TRUE
+C016,AR/VR Development with Unity,Udemy,https://www.udemy.com/topic/virtual-reality/,490,8,FALSE
+C017,Technical Writing,Google,https://developers.google.com/tech-writing,0,4,TRUE
+C018,IT Support,Google,https://grow.google/certificates/it-support/,0,26,TRUE
+C019,Site Reliability Engineering,LinkedIn Learning,https://www.linkedin.com/learning/topics/site-reliability-engineering,0,4,FALSE
+C020,Product Management: Foundations,Coursera,https://www.coursera.org/learn/product-management-foundations,0,4,TRUE
+C021,Social Media Marketing,Meta,https://www.coursera.org/learn/social-media-marketing-introduction,0,4,TRUE
+C022,FinTech Foundations,Coursera,https://www.coursera.org/learn/fintech-foundations,0,4,TRUE
+C023,AWS Solutions Architect,AWS,https://aws.amazon.com/training/,0,8,FALSE
+C024,Embedded Systems,edX,https://www.edx.org/learn/embedded-systems,0,12,FALSE
+C025,MLOps: Machine Learning Operations,Duke on Coursera,https://www.coursera.org/specializations/mlops-machine-learning-duke,0,12,FALSE
+C026,Google Advanced Data Analytics,Google,https://grow.google/intl/en_in/advanced-data-analytics/,0,26,FALSE
+C027,IBM AI Engineering,Coursera,https://www.coursera.org/professional-certificates/ai-engineering,0,10,FALSE
+C028,Cloud Computing,AWS,https://aws.amazon.com/training/,0,6,TRUE
+C029,DevOps Fundamentals,Udemy,https://www.udemy.com/topic/devops/,490,8,FALSE
+C030,Backend Development with Node.js,Coursera,https://www.coursera.org/learn/developing-back-end-apps-with-nodejs,0,4,TRUE
+C001,Google Data Analytics Professional Certificate,Coursera,https://www.coursera.org/professional-certificates/google-data-analytics,3928,26,TRUE
+C002,Introduction to Data Science with Python,SWAYAM,https://onlinecourses.swayam2.ac.in/aic20_sp15/preview,0,12,FALSE
+C003,AWS Cloud Practitioner Essentials,Amazon,https://www.aws.training/Details/eLearning?id=60697,0,4,TRUE
+C004,Learn SQL for Data Analysis,Udacity,https://www.udacity.com/course/sql-for-data-analysis--ud198,13599,4,FALSE
+C005,Frontend Web Developer Nanodegree,Udacity,https://www.udacity.com/course/front-end-web-developer-nanodegree--nd0011,39999,16,FALSE
+C006,User Experience Design Fundamentals,Udemy,https://www.udemy.com/course/ux-fundamentals,2000,6,TRUE

@@ -1,0 +1,120 @@
+skill_id,name,category
+S001,SQL,Programming
+S002,Python,Programming
+S003,Statistics,Math
+S004,Data Visualization,Tools
+S005,Communication,Soft skills
+S006,Machine Learning,Domain Knowledge
+S007,Deep Learning,Domain Knowledge
+S008,Java,Programming
+S009,AWS,Tools
+S010,Docker,Tools
+S011,Kubernetes,Tools
+S012,JavaScript,Programming
+S013,React,Tools
+S014,Node.js,Tools
+S015,Android Development,Programming
+S016,Cybersecurity Fundamentals,Domain Knowledge
+S017,Testing,Tools
+S018,UI Design,Design
+S019,UX Research,Design
+S020,Business Analysis,Soft skills
+S021,SEO,Marketing
+S022,Content Creation,Marketing
+S023,Blockchain,Domain Knowledge
+S024,Robotics Programming,Programming
+S025,IoT Protocols,Domain Knowledge
+S026,Unity,Tools
+S027,AR/VR Tools,Tools
+S028,Technical Writing,Soft skills
+S029,Support Skills,Soft skills
+S030,SRE Practices,Domain Knowledge
+S031,Product Management,Soft skills
+S032,Social Media Tools,Tools
+S033,FinTech Knowledge,Domain Knowledge
+S034,Architecture Design,Domain Knowledge
+S035,Embedded C,Programming
+S036,MLOps,Domain Knowledge
+S037,Git,Tools
+S038,Problem Solving,Soft skills
+S039,Cloud Computing,Tools
+S040,CI/CD,Tools
+S041,API Development,Programming
+S042,HTML/CSS,Programming
+S043,Flutter,Tools
+S044,Network Security,Domain Knowledge
+S045,Agile Methodology,Soft skills
+S046,Data Wrangling,Tools
+S047,Power BI,Tools
+S048,Tableau,Tools
+S049,Ethical Hacking,Domain Knowledge
+S050,Manual Testing,Tools
+S051,Automation Testing,Tools
+S052,Figma,Tools
+S053,Adobe XD,Tools
+S054,Requirement Gathering,Soft skills
+S055,Keyword Research,Marketing
+S056,Google Analytics,Tools
+S057,Copywriting,Marketing
+S058,Solidity,Programming
+S059,Ethereum,Domain Knowledge
+S060,C++,Programming
+S061,Sensors Integration,Domain Knowledge
+S062,MQTT,Domain Knowledge
+S063,Unreal Engine,Tools
+S064,C#,Programming
+S065,Markdown,Tools
+S066,Troubleshooting,Soft skills
+S067,Monitoring Tools,Tools
+S068,Prometheus,Tools
+S069,User Stories,Soft skills
+S070,Roadmap Planning,Soft skills
+S071,Hootsuite,Tools
+S072,Financial Modeling,Domain Knowledge
+S073,Regulatory Compliance,Domain Knowledge
+S074,Scalability Design,Domain Knowledge
+S075,Microcontrollers,Domain Knowledge
+S076,Model Deployment,Domain Knowledge
+S077,Terraform,Tools
+S078,Ansible,Tools
+S079,REST APIs,Programming
+S080,Swift,Programming
+S001,SQL,Programming
+S002,Python,Programming
+S003,R,Programming
+S004,Java,Programming
+S005,JavaScript,Programming
+S006,HTML/CSS,Programming
+S007,C++,Programming
+S008,Solidity,Programming
+S009,Statistics,Math
+S010,Linear Algebra,Math
+S011,Calculus,Math
+S012,Probability,Math
+S013,Tableau,Tools
+S014,Power BI,Tools
+S015,Excel,Tools
+S016,Jupyter Notebooks,Tools
+S017,Apache Spark,Tools
+S018,AWS,Tools
+S019,Azure,Tools
+S020,GCP,Tools
+S021,Docker,Tools
+S022,Kubernetes,Tools
+S023,React,Framework
+S024,Node.js,Framework
+S025,Angular,Framework
+S026,.NET,Framework
+S027,TensorFlow,Framework
+S028,PyTorch,Framework
+S029,Scikit-learn,Framework
+S030,Unity,Framework
+S031,Unreal Engine,Framework
+S032,Git,Tools
+S033,Linux,Tools
+S034,Data Visualization,Soft Skill
+S035,Problem Solving,Soft Skill
+S036,Communication,Soft Skill
+S037,Teamwork,Soft Skill
+S038,Project Management,Soft Skill
+S039,Agile/Scrum,Soft Skill

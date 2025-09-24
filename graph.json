@@ -1,0 +1,543 @@
+{
+    "nodes":  [
+                  {
+                      "id":  "R004",
+                      "title":  "AI/ML Engineer",
+                      "domain":  "AI/ML",
+                      "score":  0.6156625783443451
+                  },
+                  {
+                      "id":  "R003",
+                      "title":  "Data Engineer",
+                      "domain":  "Data",
+                      "score":  0.6102054762840271
+                  },
+                  {
+                      "id":  "R001",
+                      "title":  "AI/ML Engineer",
+                      "domain":  "AI/ML",
+                      "score":  0.6043304097652435
+                  },
+                  {
+                      "id":  "R002",
+                      "title":  "Data Scientist",
+                      "domain":  "AI/ML",
+                      "score":  0.5996522200107575
+                  },
+                  {
+                      "id":  "R006",
+                      "title":  "DevOps Engineer",
+                      "domain":  "Cloud/Infra",
+                      "score":  0.5987894582748413
+                  },
+                  {
+                      "id":  "R008",
+                      "title":  "Full-Stack Developer",
+                      "domain":  "Software Development",
+                      "score":  0.5842450320720673
+                  },
+                  {
+                      "id":  "R024",
+                      "title":  "MLOps Engineer",
+                      "domain":  "AI/ML",
+                      "score":  0.579780969619751
+                  },
+                  {
+                      "id":  "R005",
+                      "title":  "DevOps Engineer",
+                      "domain":  "DevOps",
+                      "score":  0.5752327644824982
+                  },
+                  {
+                      "id":  "R030",
+                      "title":  "MLOps Engineer",
+                      "domain":  "AI/ML",
+                      "score":  0.5711961436271668
+                  },
+                  {
+                      "id":  "R016",
+                      "title":  "Blockchain Developer",
+                      "domain":  "Programming",
+                      "score":  0.5698800730705261
+                  },
+                  {
+                      "id":  "R009",
+                      "title":  "Full-Stack Developer",
+                      "domain":  "Programming",
+                      "score":  0.5665685439109802
+                  },
+                  {
+                      "id":  "R017",
+                      "title":  "Blockchain Developer",
+                      "domain":  "Blockchain",
+                      "score":  0.5647005343437195
+                  },
+                  {
+                      "id":  "R019",
+                      "title":  "IoT Engineer",
+                      "domain":  "IoT",
+                      "score":  0.5645830237865448
+                  },
+                  {
+                      "id":  "R010",
+                      "title":  "Cybersecurity Analyst",
+                      "domain":  "Security",
+                      "score":  0.5516907918453217
+                  },
+                  {
+                      "id":  "R007",
+                      "title":  "Backend Developer",
+                      "domain":  "Programming",
+                      "score":  0.5462087607383728
+                  },
+                  {
+                      "id":  "R023",
+                      "title":  "Robotics Engineer",
+                      "domain":  "Hardware/AI",
+                      "score":  0.5454221415519714
+                  },
+                  {
+                      "id":  "R022",
+                      "title":  "IoT Engineer",
+                      "domain":  "Hardware/Software",
+                      "score":  0.5411271357536316
+                  },
+                  {
+                      "id":  "R018",
+                      "title":  "Robotics Engineer",
+                      "domain":  "Robotics",
+                      "score":  0.53618842959404
+                  },
+                  {
+                      "id":  "R011",
+                      "title":  "Cybersecurity Analyst",
+                      "domain":  "Security",
+                      "score":  0.536055554151535
+                  },
+                  {
+                      "id":  "R020",
+                      "title":  "Site Reliability Engineer",
+                      "domain":  "Cloud/Infra",
+                      "score":  0.5259551453590393
+                  },
+                  {
+                      "id":  "R021",
+                      "title":  "Embedded Engineer",
+                      "domain":  "Hardware",
+                      "score":  0.5241103231906892
+                  },
+                  {
+                      "id":  "R029",
+                      "title":  "Embedded Engineer",
+                      "domain":  "Embedded Systems",
+                      "score":  0.5216624057292938
+                  },
+                  {
+                      "id":  "R015",
+                      "title":  "Solutions Architect",
+                      "domain":  "Cloud/Infra",
+                      "score":  0.5177876555919647
+                  },
+                  {
+                      "id":  "R028",
+                      "title":  "Solutions Architect",
+                      "domain":  "Architecture",
+                      "score":  0.5158448135852813
+                  },
+                  {
+                      "id":  "R025",
+                      "title":  "FinTech Analyst",
+                      "domain":  "Finance/Data",
+                      "score":  0.5067266273498535
+                  },
+                  {
+                      "id":  "R012",
+                      "title":  "UI/UX Designer",
+                      "domain":  "Design",
+                      "score":  0.5051743304729461
+                  },
+                  {
+                      "id":  "R014",
+                      "title":  "Product Manager (Tech)",
+                      "domain":  "Management",
+                      "score":  0.5010268890857696
+                  },
+                  {
+                      "id":  "R027",
+                      "title":  "FinTech Analyst",
+                      "domain":  "Finance",
+                      "score":  0.48313850760459903
+                  },
+                  {
+                      "id":  "R013",
+                      "title":  "UI/UX Designer",
+                      "domain":  "Design",
+                      "score":  0.47118884861469273
+                  },
+                  {
+                      "id":  "R026",
+                      "title":  "SEO Specialist",
+                      "domain":  "Marketing",
+                      "score":  0.46901950955390936
+                  }
+              ],
+    "edges":  [
+                  {
+                      "source":  "R004",
+                      "target":  "R003",
+                      "sim":  0.333
+                  },
+                  {
+                      "source":  "R004",
+                      "target":  "R002",
+                      "sim":  0.263
+                  },
+                  {
+                      "source":  "R004",
+                      "target":  "R024",
+                      "sim":  0.25
+                  },
+                  {
+                      "source":  "R004",
+                      "target":  "R005",
+                      "sim":  0.4
+                  },
+                  {
+                      "source":  "R004",
+                      "target":  "R030",
+                      "sim":  0.231
+                  },
+                  {
+                      "source":  "R004",
+                      "target":  "R023",
+                      "sim":  0.273
+                  },
+                  {
+                      "source":  "R004",
+                      "target":  "R028",
+                      "sim":  0.25
+                  },
+                  {
+                      "source":  "R003",
+                      "target":  "R001",
+                      "sim":  0.312
+                  },
+                  {
+                      "source":  "R003",
+                      "target":  "R002",
+                      "sim":  0.333
+                  },
+                  {
+                      "source":  "R003",
+                      "target":  "R008",
+                      "sim":  0.231
+                  },
+                  {
+                      "source":  "R003",
+                      "target":  "R024",
+                      "sim":  0.364
+                  },
+                  {
+                      "source":  "R003",
+                      "target":  "R005",
+                      "sim":  0.312
+                  },
+                  {
+                      "source":  "R003",
+                      "target":  "R030",
+                      "sim":  0.231
+                  },
+                  {
+                      "source":  "R001",
+                      "target":  "R002",
+                      "sim":  0.208
+                  },
+                  {
+                      "source":  "R001",
+                      "target":  "R008",
+                      "sim":  0.312
+                  },
+                  {
+                      "source":  "R001",
+                      "target":  "R013",
+                      "sim":  0.25
+                  },
+                  {
+                      "source":  "R002",
+                      "target":  "R008",
+                      "sim":  0.2
+                  },
+                  {
+                      "source":  "R002",
+                      "target":  "R019",
+                      "sim":  0.211
+                  },
+                  {
+                      "source":  "R002",
+                      "target":  "R010",
+                      "sim":  0.211
+                  },
+                  {
+                      "source":  "R002",
+                      "target":  "R027",
+                      "sim":  0.211
+                  },
+                  {
+                      "source":  "R006",
+                      "target":  "R008",
+                      "sim":  0.5
+                  },
+                  {
+                      "source":  "R006",
+                      "target":  "R009",
+                      "sim":  0.273
+                  },
+                  {
+                      "source":  "R006",
+                      "target":  "R010",
+                      "sim":  0.273
+                  },
+                  {
+                      "source":  "R006",
+                      "target":  "R007",
+                      "sim":  0.25
+                  },
+                  {
+                      "source":  "R006",
+                      "target":  "R027",
+                      "sim":  0.273
+                  },
+                  {
+                      "source":  "R008",
+                      "target":  "R017",
+                      "sim":  0.25
+                  },
+                  {
+                      "source":  "R008",
+                      "target":  "R007",
+                      "sim":  0.333
+                  },
+                  {
+                      "source":  "R024",
+                      "target":  "R005",
+                      "sim":  0.333
+                  },
+                  {
+                      "source":  "R024",
+                      "target":  "R030",
+                      "sim":  0.364
+                  },
+                  {
+                      "source":  "R005",
+                      "target":  "R030",
+                      "sim":  0.312
+                  },
+                  {
+                      "source":  "R005",
+                      "target":  "R020",
+                      "sim":  0.3
+                  },
+                  {
+                      "source":  "R016",
+                      "target":  "R023",
+                      "sim":  0.2
+                  },
+                  {
+                      "source":  "R016",
+                      "target":  "R022",
+                      "sim":  0.333
+                  },
+                  {
+                      "source":  "R016",
+                      "target":  "R020",
+                      "sim":  0.267
+                  },
+                  {
+                      "source":  "R016",
+                      "target":  "R015",
+                      "sim":  0.625
+                  },
+                  {
+                      "source":  "R016",
+                      "target":  "R014",
+                      "sim":  0.5
+                  },
+                  {
+                      "source":  "R016",
+                      "target":  "R026",
+                      "sim":  0.714
+                  },
+                  {
+                      "source":  "R009",
+                      "target":  "R007",
+                      "sim":  0.364
+                  },
+                  {
+                      "source":  "R009",
+                      "target":  "R012",
+                      "sim":  0.273
+                  },
+                  {
+                      "source":  "R017",
+                      "target":  "R019",
+                      "sim":  0.273
+                  },
+                  {
+                      "source":  "R019",
+                      "target":  "R028",
+                      "sim":  0.273
+                  },
+                  {
+                      "source":  "R010",
+                      "target":  "R023",
+                      "sim":  0.3
+                  },
+                  {
+                      "source":  "R010",
+                      "target":  "R028",
+                      "sim":  0.273
+                  },
+                  {
+                      "source":  "R010",
+                      "target":  "R027",
+                      "sim":  0.273
+                  },
+                  {
+                      "source":  "R007",
+                      "target":  "R021",
+                      "sim":  0.25
+                  },
+                  {
+                      "source":  "R007",
+                      "target":  "R025",
+                      "sim":  0.25
+                  },
+                  {
+                      "source":  "R007",
+                      "target":  "R012",
+                      "sim":  0.364
+                  },
+                  {
+                      "source":  "R023",
+                      "target":  "R022",
+                      "sim":  0.2
+                  },
+                  {
+                      "source":  "R023",
+                      "target":  "R028",
+                      "sim":  0.3
+                  },
+                  {
+                      "source":  "R023",
+                      "target":  "R014",
+                      "sim":  0.2
+                  },
+                  {
+                      "source":  "R023",
+                      "target":  "R026",
+                      "sim":  0.2
+                  },
+                  {
+                      "source":  "R022",
+                      "target":  "R028",
+                      "sim":  0.3
+                  },
+                  {
+                      "source":  "R022",
+                      "target":  "R025",
+                      "sim":  0.3
+                  },
+                  {
+                      "source":  "R022",
+                      "target":  "R012",
+                      "sim":  0.3
+                  },
+                  {
+                      "source":  "R022",
+                      "target":  "R014",
+                      "sim":  0.2
+                  },
+                  {
+                      "source":  "R022",
+                      "target":  "R013",
+                      "sim":  0.2
+                  },
+                  {
+                      "source":  "R022",
+                      "target":  "R026",
+                      "sim":  0.2
+                  },
+                  {
+                      "source":  "R018",
+                      "target":  "R029",
+                      "sim":  0.625
+                  },
+                  {
+                      "source":  "R020",
+                      "target":  "R021",
+                      "sim":  0.429
+                  },
+                  {
+                      "source":  "R020",
+                      "target":  "R015",
+                      "sim":  0.25
+                  },
+                  {
+                      "source":  "R020",
+                      "target":  "R026",
+                      "sim":  0.267
+                  },
+                  {
+                      "source":  "R021",
+                      "target":  "R012",
+                      "sim":  0.273
+                  },
+                  {
+                      "source":  "R015",
+                      "target":  "R025",
+                      "sim":  0.273
+                  },
+                  {
+                      "source":  "R015",
+                      "target":  "R014",
+                      "sim":  0.625
+                  },
+                  {
+                      "source":  "R015",
+                      "target":  "R026",
+                      "sim":  0.857
+                  },
+                  {
+                      "source":  "R028",
+                      "target":  "R025",
+                      "sim":  0.273
+                  },
+                  {
+                      "source":  "R028",
+                      "target":  "R012",
+                      "sim":  0.273
+                  },
+                  {
+                      "source":  "R028",
+                      "target":  "R013",
+                      "sim":  0.267
+                  },
+                  {
+                      "source":  "R025",
+                      "target":  "R012",
+                      "sim":  0.4
+                  },
+                  {
+                      "source":  "R014",
+                      "target":  "R026",
+                      "sim":  0.714
+                  },
+                  {
+                      "source":  "R027",
+                      "target":  "R013",
+                      "sim":  0.357
+                  }
+              ],
+    "center":  "R004"
+}
+
