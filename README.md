@@ -47,7 +47,7 @@ streamlit run frontend/app.py
 export MODE=gcp
 export GCP_PROJECT=<your-project-id>
 export GCP_LOCATION=us-central1
-export GEMINI_API_KEY=AIzaSyAZblFFV6GHddNh6Y5idWYx3VzEBE-IZsc # from aistudio.google.com
+export GEMINI_API_KEY=<GEMINI_API_KEY> # from aistudio.google.com
 ```
 2) **Backend local test with ADC** (optional)
 Make sure Application Default Credentials are configured:
